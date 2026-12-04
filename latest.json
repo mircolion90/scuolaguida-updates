@@ -1,8 +1,8 @@
 {
-  "version": "1.15.3",
-  "url": "https://github.com/mircolion90/scuolaguida-updates/releases/download/v1.15.3/ScuolaGuidaNativeSetup-1.15.3.exe",
-  "sha256": "64e5f0112beea6c6b838d19170909a221b0ecb63dabfb46381f8771c87980552",
-  "notes": "ScuolaGuida Suite 1.15.3: correzione dell'Assistente AI locale sperimentale. Le installazioni provenienti da versioni precedenti alla 1.15 che restavano collegate a Ollama passano automaticamente all'IA locale integrata; le configurazioni scelte dall'amministratore (Ollama con URL o modello, provider cloud, LM Studio) restano invariate. Modello e prestazioni dell'IA invariati. Installer di circa 1,36 GB. Dalla 1.15.0/1.15.1 l'aggiornamento automatico non è possibile: aggiornare una volta a mano.",
+  "version": "1.15.4",
+  "url": "https://github.com/mircolion90/scuolaguida-updates/releases/download/v1.15.4/ScuolaGuidaNativeSetup-1.15.4.exe",
+  "sha256": "b1fc9b299c6f9e155ae6fd63a0caec09e81c53ef2e5d03bb7ca81a26176f37a1",
+  "notes": "ScuolaGuida Suite 1.15.4: aggiornamento di sicurezza. Dipendenze aggiornate, senza vulnerabilità note alla data del rilascio, e runtime aggiornati: PostgreSQL 16.16, Node.js 22.23.5, Caddy 2.11.9. Corretto un conflitto di avvio del servizio Portale Allievi che poteva interrompere installazioni e aggiornamenti con il Portale attivo. Dati, configurazione e licenza invariati. Installer di circa 1,27 GB. Dalla 1.15.0/1.15.1 l'aggiornamento automatico non è possibile: aggiornare una volta a mano.",
   "mandatory": false,
-  "releaseDate": "2026-10-06"
+  "releaseDate": "2026-12-03"
 }
